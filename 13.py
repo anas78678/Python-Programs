@@ -6,5 +6,4 @@ for _ in range(terms):
     nth = n1 + n2
     n1 = n2
     n2 = nth
-
-print("\nThis Output is Produced by Moh Anas !")
+print("\nThis Output is Produced by Moh Anas!")
